@@ -6,6 +6,6 @@ The CSVs are derived from the actual PCB and symbol records. `legacy_bom_audit.c
 
 **Electrical caution:** The archived SSAJ120100 slide switch is directly in the battery positive path. The [manufacturer rating](https://tech.alpsalpine.com/e/products/detail/SSAJ120100/) is 10 mA maximum at 5 V DC for resistive loads, below normal sensor-node current. Do not use the historical circuit as an order-ready LiPo-powered design; use the revised power path after verification. Other limitations include SPI boot-state control, local supply bypassing and ambiguous passive values.
 
-No native DRC/physical test passed for this archived export is claimed. New improvements are maintained separately in [R1](../revised/) and [R2](../R2/).
+No native DRC/physical test passed for this archived export is claimed. New improvements are maintained separately in [the improved design](../improved/).
 
 Archive SHA-256: `265518698741f63556dfde56c3a9ad005613fbd577c1b196cde99f610fbdc96c`.

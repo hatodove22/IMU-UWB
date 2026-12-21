@@ -12,6 +12,6 @@ Copyright 2025–2026 IMU-UWB contributors. The project releases the following w
 
 The historical EasyEDA Pro archive is retained verbatim. The project license covers the project-authored design, not a blanket relicensing of embedded third-party content. Do not separate or redistribute such library records under different terms. Manufacturer component data and marks remain the property of their respective rights holders.
 
-For CERN-OHL-P-2.0 modifications, retain notices and record modification dates/descriptions. R1 (2026-12-21) revised power protection, decoupling/control support, and PCB routing; R2 (2026-12-21) added the horizontal JST, updated schematic organization and local placement/routing, and adapted the GooseBumpsEdgeV2 v13 rail geometry to the enclosure. The July 2025 source archive remains unchanged.
+For CERN-OHL-P-2.0 modifications, retain notices and record modification dates/descriptions. The improved design (2026-12-21) revises power protection, decoupling/control support, and PCB routing; adds the horizontal JST, updated schematic organization and local placement/routing; and adapts the GooseBumpsEdgeV2 v13 rail geometry to the enclosure. The July 2025 source archive remains unchanged.
 
 This research hardware is distributed as-is; neither a manufacturing approval nor electrical, battery, or radio compliance certification is implied.

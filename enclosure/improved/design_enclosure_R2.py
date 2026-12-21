@@ -20,9 +20,9 @@ from OCP.BRepCheck import BRepCheck_Analyzer
 from OCP.ShapeUpgrade import ShapeUpgrade_UnifySameDomain
 
 OUT=Path(__file__).resolve().parent
-parser=argparse.ArgumentParser(description='Generate IMU-UWB R1 enclosure parts; source CAD not required for generation.')
+parser=argparse.ArgumentParser(description='Generate improved IMU-UWB enclosure parts; source CAD not required for generation.')
 parser.add_argument('--reference-step',type=Path,default=None,help='Optional original August 2025 assembly STEP for private mechanical validation only')
-parser.add_argument('--board-data',type=Path,default=None,help='Optional R1 design_data.json; read additions for clearance tests')
+parser.add_argument('--board-data',type=Path,default=None,help='Optional board placement data; read additions for clearance tests')
 args=parser.parse_args(); ORIGINAL=args.reference_step
 # Mechanical coordinates: x = old x, y = -old z, z = old y.
 # PCB agent convention top-down y = 30-y (approx). All dimensions mm.
@@ -185,7 +185,7 @@ export(compound([base,divider,low_lid,grommet]),'case_assembly_only',False)
 # Optional old vendor-model assembly remains private; side-entry candidate uses mated envelope below.
 if parts:
     w=STEPControl_Writer();w.Transfer(compound([base,divider,legacy_lid,battery,fpc_legacy]+parts),STEPControl_AsIs)
-    (OUT/'internal_reference').mkdir(exist_ok=True);w.Write(str(OUT/'internal_reference'/'assembly_R1_compatible.step'))
+    (OUT/'internal_reference').mkdir(exist_ok=True);w.Write(str(OUT/'internal_reference'/'assembly_reference.step'))
 # Geometry tests:
 def nsolids(shape):
     e=TopExp_Explorer(shape,TopAbs_SOLID); n=0

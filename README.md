@@ -1,6 +1,6 @@
 # IMU–UWB Wearable Sensor Node
 
-**Open-source research hardware • July 2025 reference archive and R1/R2 prototype designs.**
+**Open-source research hardware • Original July 2025 design and an improved wearable prototype.**
 
 A compact wearable sensor node integrating inertial sensing and inter-node UWB ranging for motion research. The original July 2025 design combines the Seeed Studio XIAO ESP32-S3 Plus microcontroller, CEVA BNO086 IMU and Qorvo DWM3000 radio module on a compact stepped carrier board. The two sensors use separate SPI interfaces.
 
@@ -15,27 +15,15 @@ The historical design is the reference release. The editable EasyEDA Pro project
 | Parts audit | [BOM audit](hardware/2025-07/legacy_bom_audit.csv) (not an orderable BOM) |
 | Original enclosure design (separate August 2025 revision) | [STEP source](enclosure/2025-08/) |
 
-## Improved design
+## Improved prototype (December 2026)
 
-### R2 — current prototype candidate
+![External antenna and band rail](assets/improved_FPC_case_hero.png)
 
-![R2 external antenna and band rail](assets/R2_FPC_case_hero.png)
+The improved design retains the 40 × 30 mm stepped PCB envelope and the processor, IMU and UWB module placement. It adds a battery isolation circuit, improved IMU/UWB support circuits, a side-entry JST PH battery connector, local rerouting, and a five-sheet functional schematic (overview, power, host, UWB, IMU). Open the [Editable hardware and manufacturing candidate](hardware/improved/) or [schematic PDF](hardware/improved/R2_schematic.pdf). The enclosure uses the actual GooseBumpsEdgeV2 v13 slide-rail geometry and accommodates the exterior adhesive FPC antenna, protected side cable loop and internal protected 350 mAh LiPo. See the [enclosure source, assembly guide and printable parts](enclosure/improved/).
 
-R2 retains the 40 × 30 mm stepped PCB envelope and the processor, IMU and UWB module placement. It introduces a side-entry JST PH battery connector, local rerouting, and a five-sheet functional schematic (overview, power, host, UWB, IMU). Open the [R2 editable hardware and manufacturing candidate](hardware/R2/) or [schematic PDF](hardware/R2/R2_schematic.pdf). R2's enclosure uses the actual GooseBumpsEdgeV2 v13 slide-rail geometry and accommodates the exterior adhesive FPC antenna, protected side cable loop and internal protected 350 mAh LiPo. See the [R2 enclosure source, assembly guide and printable parts](enclosure/R2/).
+![Improved PCB layout](assets/improved_top_view.png)
 
-![R2 PCB layout](assets/R2_top_view.png)
-
-R2 is a CAD-validated prototype candidate: native PCB DRC reported zero violations, zero unconnected pads and zero footprint errors; 133 connected reference/pad keys match its exported schematic netlist. The enclosure's dimensional checks use the final R2 layout and inherited rail channel; actual band latch/fit, real cable routing, battery, antenna coexistence, charging and operation remain untested. Keep the specific R2 board and case paired. The FPC-to-DWM3000 nominal box separation is about 8.4 mm with only 6.5 mm lateral spacing, so free-space and body-worn RF tests remain important. R2 intentionally preserves a slim profile rather than claiming ideal isolation.
-
-### R1 — previous prototype candidate
-
-![R1 PCB layout](assets/R1_top_view.png)
-
-A follow-up R1 prototype candidate is available with the same device concept, principal placement and board envelope: explicit startup controls, supply integrity, manufacturable component selection, four-layer routing/ground, and an enclosure compatible with selected Apple Watch band adapters. See [revised hardware](hardware/revised/) (KiCad, candidate manufacturing output) and [revised enclosure](enclosure/revised/). These are separate engineering candidates, not silently substituted historical files. R1 native PCB DRC: zero violations and unconnected pads; schematic-to-board connectivity independently matched 133 unique connected pad keys. Native ERC, real assembly, power, IMU/UWB operation, enclosure fit and field performance are not verified.
-
-![R1 enclosure concept](assets/R1_case_concept.png)
-
-R1 case uses a removable screw-capture rail for the small Apple Watch band family; it is not a native slide-and-click release mechanism. Nominal CAD checks passed, physical fit and retention remain to be verified. The tall lid matches the current vertical JST; lower lid is a future option only.
+The improved design is a CAD-validated prototype candidate: native PCB DRC reported zero violations, zero unconnected pads and zero footprint errors; 133 connected reference/pad keys match its exported schematic netlist. The enclosure's dimensional checks use the final board layout and inherited rail channel; actual band latch/fit, real cable routing, battery, antenna coexistence, charging and operation remain untested. Keep the improved board and case paired. The FPC-to-DWM3000 nominal box separation is about 8.4 mm with only 6.5 mm lateral spacing, so free-space and body-worn RF tests remain important. The design intentionally preserves a slim profile rather than claiming ideal isolation.
 
 ## Reproducing and validating
 
