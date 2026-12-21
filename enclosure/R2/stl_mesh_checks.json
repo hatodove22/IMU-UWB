@@ -1,0 +1,42 @@
+{
+  "base_tray_v13_rails.stl": {
+    "triangles": 5412,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "battery_divider.stl": {
+    "triangles": 280,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coax_side_guard_TPU.stl": {
+    "triangles": 558,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coax_side_guard_vertical_TPU.stl": {
+    "triangles": 558,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "cover_side_entry_FPC_top.stl": {
+    "triangles": 5004,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "cover_vertical_JST_FPC_top.stl": {
+    "triangles": 5004,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "reference_rail_L_positioned.stl": {
+    "triangles": 524,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "reference_rail_R_positioned.stl": {
+    "triangles": 524,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "antenna_sleeve_TPU.stl": {
+    "triangles": 836,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "base_tray.stl": {
+    "triangles": 5514,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "battery_divider.stl": {
+    "triangles": 280,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coax_grommet_TPU.stl": {
+    "triangles": 280,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coupon_1.8_base.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coupon_1.8_cap.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coupon_2.1_base.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coupon_2.1_cap.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coupon_2.4_base.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "coupon_2.4_cap.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "cover_legacy_header.stl": {
+    "triangles": 7088,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "cover_side_entry_header.stl": {
+    "triangles": 4656,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "rail_base_L.stl": {
+    "triangles": 802,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "rail_base_R.stl": {
+    "triangles": 802,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "rail_cap_L.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  },
+  "rail_cap_R.stl": {
+    "triangles": 748,
+    "unmatched_edges_1e4mm": 0,
+    "degenerate_triangles": 0
+  }
+}

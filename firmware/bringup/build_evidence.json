@@ -1,0 +1,18 @@
+{
+  "result": "PASS: compile/link and image generation only",
+  "tested": "2026-12-21",
+  "platform": "espressif32@6.12.0",
+  "arduino": "3.20017.241212+sha.dcc1105b",
+  "sparkfun_bno08x": "1.0.6",
+  "build_profile": "seeed_xiao_esp32s3; Plus flash-size override; actual MCU module untested",
+  "ram_used_bytes": 21840,
+  "ram_limit_bytes": 327680,
+  "flash_used_bytes": 277921,
+  "app_partition_limit_bytes": 3342336,
+  "source_sha256": {
+    "src/main.cpp": "d8b9b200ce93229035413f63fcb0cc0d4f8bed0557c4dd750d7c83bfe85b4384",
+    "platformio.ini": "bd9f24ec8ebd2ca439ef56e7e86f989c30963457e4c5035dc5d0df97b204fbb1"
+  },
+  "firmware_sha256": "362cc0809b63ea5a0137c7b4746764253dfcdb95fea2ceb44b6758e78db07ec0",
+  "runtime": "Not flashed; no physical device or RF test."
+}

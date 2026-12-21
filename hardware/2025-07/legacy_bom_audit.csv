@@ -1,0 +1,28 @@
+﻿reference,device,value_override,library_value,effective_value_candidate,supplier_part_historical,manufacturer_part_historical,footprint,status
+C4,CAP_0603,10uF,100nF,10uF,,,C0603,VERIFY: generic value conflicts with override
+R3,Res_0603,1K,10K,1K,,,R0603,VERIFY: generic value conflicts with override
+R4,Res_0603,1K,10K,1K,,,R0603,VERIFY: generic value conflicts with override
+R5,Res_0603,1K,10K,1K,,,R0603,VERIFY: generic value conflicts with override
+R6,Res_0603,,10K,10K,,,R0603,VERIFY: no supplier part; generic or external assembly
+R7,Res_0603,470R,10K,470R,,,R0603,VERIFY: generic value conflicts with override
+R8,Res_0603,470R,10K,470R,,,R0603,VERIFY: generic value conflicts with override
+R9,Res_0603,470R,10K,470R,,,R0603,VERIFY: generic value conflicts with override
+R10,Res_0603,470R,10K,470R,,,R0603,VERIFY: generic value conflicts with override
+R11,Res_0603,,10K,10K,,,R0603,VERIFY: no supplier part; generic or external assembly
+U4,BNO086,,,,C5264422,BNO086,LGA-28_L5.2-W3.8-P0.50-BL,Historical identifier; current availability unverified
+U6,Seeed Studio XIAO ESP32S3 Plus,,,,,,XIAO ESP32S3 Plus,VERIFY: no supplier part; generic or external assembly
+UWB3000,DWM3000,,,,,DWM3000,WIRELM-TH_DWM1000,VERIFY: no supplier part; generic or external assembly
+CN1,B2B-PH-SM4-TB(LF)(SN),,,,C160352,B2B-PH-SM4-TB(LF)(SN),CONN-SMD_B2B-PH-SM4-TB-LF-SN,Historical identifier; current availability unverified
+SW1,SSAJ120100,,,,C160864,SSAJ120100,SW-SMD_SSAJ120100,Historical identifier; current availability unverified
+LED1,LTST-C170YKT,,,,C125092,LTST-C170YKT,LED0805-RD_YELLOW,Historical identifier; current availability unverified
+LED2,LTST-C170YKT,,,,C125092,LTST-C170YKT,LED0805-RD_YELLOW,Historical identifier; current availability unverified
+LED3,LTST-C170YKT,,,,C125092,LTST-C170YKT,LED0805-RD_YELLOW,Historical identifier; current availability unverified
+LED4,LTST-C170YKT,,,,C125092,LTST-C170YKT,LED0805-RD_YELLOW,Historical identifier; current availability unverified
+C3,GRM155B11A104KA01D,,100nF,100nF,C85946,GRM155B11A104KA01D,C0402,Historical identifier; current availability unverified
+C5,CAP_0603,,100nF,100nF,,,C0603,VERIFY: no supplier part; generic or external assembly
+R12,Res_0603,,10K,10K,,,R0603,VERIFY: no supplier part; generic or external assembly
+C6,CAP_0603,22pF,100nF,22pF,,,C0603,VERIFY: generic value conflicts with override
+C7,CAP_0603,22pF,100nF,22pF,,,C0603,VERIFY: generic value conflicts with override
+X1,Q13FC13500004_C32346,,32.768kHz,32.768kHz,C32346,Q13FC13500004,FC-135R_L3.2-W1.5,Historical identifier; current availability unverified
+R13,Res_0603,,10K,10K,,,R0603,VERIFY: no supplier part; generic or external assembly
+R14,Res_0603,,10K,10K,,,R0603,VERIFY: no supplier part; generic or external assembly

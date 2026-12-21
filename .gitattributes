@@ -1,0 +1,15 @@
+# Preserve CAD and fabrication bytes, including historical archive checksums
+*.epro binary
+*.pdf binary
+*.png binary
+*.stl binary
+*.step -text
+hardware/** -text
+enclosure/** -text
+assets/** -text
+*.md text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.ini text eol=lf
+*.bib text eol=lf
+*.txt text eol=lf

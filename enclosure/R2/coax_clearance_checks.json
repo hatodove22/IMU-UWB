@@ -1,0 +1,32 @@
+{
+  "base_tray_v13_rails": {
+    "minimum_centerline_distance_mm": 4.5,
+    "point_mm": [
+      -1.1133333333333333,
+      18.22828887442133,
+      6.3
+    ],
+    "under_max_cable_radius_samples": 0,
+    "points_mm": []
+  },
+  "cover_side_entry_FPC_top": {
+    "minimum_centerline_distance_mm": 0.75,
+    "point_mm": [
+      -3.5,
+      18.22828887442133,
+      6.3
+    ],
+    "under_max_cable_radius_samples": 0,
+    "points_mm": []
+  },
+  "coax_side_guard_TPU": {
+    "minimum_centerline_distance_mm": 0.7515,
+    "point_mm": [
+      -8.498540070400963,
+      13.605065801070802,
+      8.501952052257685
+    ],
+    "under_max_cable_radius_samples": 0,
+    "points_mm": []
+  }
+}

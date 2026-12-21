@@ -1,0 +1,14 @@
+{
+  "native_schematic_connected_unique_keys": 133,
+  "physical_connected_unique_keys": 133,
+  "net_mismatches": [],
+  "intended_mismatches": [],
+  "duplicate_pad_conflicts": [],
+  "footprint_id_mismatches": [],
+  "components": 38,
+  "pads": 177,
+  "copper_layers": 4,
+  "tracks": 473,
+  "vias": 45,
+  "ground_vias": 14
+}

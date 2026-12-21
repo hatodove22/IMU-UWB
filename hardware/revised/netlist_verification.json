@@ -1,0 +1,37 @@
+{
+  "native_schematic_netlist": 133,
+  "physical_connected_unique_pad_keys": 133,
+  "mismatches": [],
+  "duplicate_pad_net_conflicts": [],
+  "intended_vs_board_mismatches": [],
+  "components": 38,
+  "physical_pads": 177,
+  "layers": 4,
+  "track_count": 483,
+  "via_count": 35,
+  "gnd_via_count": 13,
+  "trace_widths_mm_by_net_group": {
+    "VBAT_RAW": [
+      0.4
+    ],
+    "VBAT_SW": [
+      0.4
+    ],
+    "FET_COMMON": [
+      0.4
+    ],
+    "3V3": [
+      0.25
+    ],
+    "GND": [
+      0.17,
+      0.22
+    ],
+    "UWB_SCK": [
+      0.17
+    ],
+    "IMU_SCK": [
+      0.17
+    ]
+  }
+}

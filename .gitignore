@@ -1,0 +1,8 @@
+# Private review only; never push internal context
+**/*_INTERNAL.md
+*.log
+*.bak
+*.tmp
+.pio/
+__pycache__/
+.env*
