@@ -1,4 +1,4 @@
-# IMU / UWB wearable enclosure R2 — private prototype release candidate
+# IMU / UWB wearable enclosure R2 — prototype design
 
 ![Case only](case_only.png)
 
@@ -6,7 +6,7 @@ R2 integrates the actual GooseBumpsEdgeV2 v13 slide-band rail geometry that was 
 
 ## Reproduce and fabricate
 
-- `design_enclosure_R2.py` is the OCP parametric CAD generator. It directly reads `reference/rail_-1.step` and `reference/rail_1.step`, extracted from the user's previous GooseBumpsEdgeV2 v13 design and reused in Aurora. They undergo rigid rotation/translation only, no scaling. These dependencies are provided for private review; provenance and redistribution rights must be approved before publication.
+- `design_enclosure_R2.py` is the OCP parametric CAD generator. It directly reads `reference/rail_-1.step` and `reference/rail_1.step`, extracted from the user's previous GooseBumpsEdgeV2 v13 design and reused in Aurora. They undergo rigid rotation/translation only, no scaling. These project-authorized dependencies are included under CERN-OHL-P-2.0; see [license mapping](../../LICENSING.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 - Run `python design_enclosure_R2.py` in a Python environment with OCP. It produces independent case solids without any historic PCB or vendor library geometry. 
 - Recommended parts: `base_tray_v13_rails`, `battery_divider`, `cover_side_entry_FPC_top` (PA12 / SLS or mechanically tested PETG) and `coax_side_guard_TPU`. All supplied as STEP + STL. `case_assembly_only.step` contains these case parts only; no vendor model. 
 - `cover_vertical_JST_FPC_top` and its matching raised guard are compatibility alternatives only; not the preferred R2 version. 
@@ -14,7 +14,7 @@ R2 integrates the actual GooseBumpsEdgeV2 v13 slide-band rail geometry that was 
 - `case_only.png`, `FPC_case_hero.png`, `cable_guard_removed.png`, `FPC_top.png`, `V13_rail_reference.png`, `rail_integration.png`: case-owned CAD and nominal antenna/cable drawing only. Other PCBA/exploded renderings and legacy reference assembly remain internal because they include old vendor component models.
 - `geometry_checks.json`, `stl_mesh_checks.json`, `coax_route.json`, `coax_clearance_checks.json`: internal review metrics, not performance certification. 
 - `render_R2.py`: case-only views are reproducible without a legacy vendor model; for private verification only, optionally supply original assembly with `--reference-step` and current PCB data with `--board-data`.
-- No publication or ordering has taken place. Do not distribute before explicit approval.
+- Released as source hardware; no ordering, physical validation or RF certification has taken place.
 
 ## Assembly
 

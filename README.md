@@ -1,6 +1,6 @@
 # IMU–UWB Wearable Sensor Node
 
-**Private release candidate — not yet approved for public distribution.**
+**Open-source research hardware • July 2025 reference archive and R1/R2 prototype designs.**
 
 A compact wearable sensor node integrating inertial sensing and inter-node UWB ranging for motion research. The original July 2025 design combines the Seeed Studio XIAO ESP32-S3 Plus microcontroller, CEVA BNO086 IMU and Qorvo DWM3000 radio module on a compact stepped carrier board. The two sensors use separate SPI interfaces.
 
@@ -42,7 +42,7 @@ R1 case uses a removable screw-capture rail for the small Apple Watch band famil
 1. Choose a hardware revision and use only its matching manufacturing files and pin map. Open native source in the stated CAD version; run ERC/DRC and inspect exported fabrication files independently before ordering.
 2. Confirm the module variants, exact part values, assembly polarity and compatible protected single-cell LiPo. Do not substitute a similarly labelled XIAO or UWB module without checking pinout and footprint.
 3. Select the matching enclosure revision. Validate battery clearance, USB and switch access, strap retention and RF keep-out with the actual assembly.
-4. Use board-specific diagnostic firmware. The historical public UMotion ranging code is for Makerfabs hardware and is not a tested binary for this board.
+4. Start with the [board-specific USB diagnostic firmware](firmware/bringup/). The historical public UMotion ranging code is for Makerfabs hardware and is not a tested binary for this board.
 5. Record the actual board and firmware revision, acquisition rate, data validity, coordinate/unit convention and measurement conditions. See [validation plan](docs/validation_plan.md).
 
 The current project is a research hardware design, not a certified commercial wearable. Radio operating authorization and battery safety must be verified for the actual assembly and region; do not assume modular approval covers the final device.
@@ -53,4 +53,4 @@ The current project is a research hardware design, not a certified commercial we
 
 ## License and attribution
 
-Pending final co-author and institutional clearance. See `LICENSE_PENDING.md`. This draft does not grant rights to third-party design files or data. The intended open-source license(s), notices, contributor credits and validation status must be finalized before release.
+Project-authored hardware and mechanical CAD are licensed under [CERN-OHL-P-2.0](LICENSE), the diagnostic firmware under [MIT](LICENSES/MIT.txt), and original documentation under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). See the [license mapping and attribution](LICENSING.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Third-party content retains its applicable rights and licenses.

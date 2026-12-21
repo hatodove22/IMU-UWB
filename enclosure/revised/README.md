@@ -38,4 +38,4 @@ The CAD case render uses simplified band and antenna envelopes; it contains no v
 - [Adafruit #2750](https://www.adafruit.com/product/2750), [PKCELL data sheet](https://cdn-shop.adafruit.com/product-files/2750/LP552035_350MAH_3.7V_20150906.pdf)
 - [Seeed XIAO ESP32S3 Plus schematic](https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf), [6440 external antenna](https://www.seeedstudio.com/2-4GHz-FPC-Antenna-1-16dBi-for-XIAO-ESP32S3-p-6440.html)
 
-No license is assigned by this prototype review; author approval and dependency rights review required before open-source publication.
+Project-authored case design is licensed under CERN-OHL-P-2.0; see [license mapping](../../LICENSING.md).
